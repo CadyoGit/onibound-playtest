@@ -1,2 +1,5 @@
-end = 2027-01-13
+# The last day people can play, written like 2027-03-31. Leave it empty for no end yet.
+end =
+
+# The address of the Steam page, starting with https://store.steampowered.com/ . Leave it empty until there is one.
 steam =
